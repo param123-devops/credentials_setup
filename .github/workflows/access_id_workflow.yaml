@@ -1,0 +1,16 @@
+name: read static variable
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  read_variable:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: pulling access_id
+        run: echo 'The ACCESS_ID is "${{ vars.ACCESS_ID }}"'
+
+    
